@@ -1,0 +1,6 @@
+{
+  "name": "Organic Fertilizer",
+  "description": "Modern e-commerce website for selling organic fertilizers online with product management, cart, and checkout.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
